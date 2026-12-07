@@ -1,13 +1,22 @@
 {%- comment -%}
   A short silent clip (or two side by side) that loops like a GIF, with a caption.
     {% include video.html src="/assets/blog/my-post/clip.mp4" poster="/assets/blog/my-post/clip.jpg" label="What it shows" caption="Markdown *works* here." %}
+  A .webm next to the .mp4 (same name) is offered first; browsers without VP9 fall back to the H.264 .mp4.
   Optional: src2/poster2/label2 add a second clip beside the first; size="wide" breaks out of the text column.
 {%- endcomment -%}
+{%- assign webm1 = include.src | replace: '.mp4', '.webm' -%}
+{%- assign webm2 = include.src2 | replace: '.mp4', '.webm' -%}
 <figure class="figure figure--video{% if include.size %} figure--{{ include.size }}{% endif %}">
   <div class="figure__clips{% if include.src2 %} figure__clips--pair{% endif %}">
-    <video src="{{ include.src | relative_url }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label | escape }}"></video>
+    <video{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label | escape }}">
+      <source src="{{ webm1 | relative_url }}" type="video/webm">
+      <source src="{{ include.src | relative_url }}" type="video/mp4">
+    </video>
     {%- if include.src2 %}
-    <video src="{{ include.src2 | relative_url }}"{% if include.poster2 %} poster="{{ include.poster2 | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label2 | escape }}"></video>
+    <video{% if include.poster2 %} poster="{{ include.poster2 | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label2 | escape }}">
+      <source src="{{ webm2 | relative_url }}" type="video/webm">
+      <source src="{{ include.src2 | relative_url }}" type="video/mp4">
+    </video>
     {%- endif %}
   </div>
   {%- if include.caption %}
