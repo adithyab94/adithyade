@@ -192,6 +192,9 @@
 
 .figure img { display: block; width: 100%; height: auto; border-radius: 6px; background: #fff; }
 
+.figure video { display: block; width: 100%; height: auto; border-radius: 6px; background: #111; }
+.figure__clips--pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
 .figure--wide { max-width: var(--wide) !important; }
 
 .figure figcaption {
@@ -279,4 +282,5 @@
   .post__pager-link--next { grid-column: 1; text-align: left; }
   .figure--chart { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .figure--chart .chart { min-width: 540px; }
+  .figure__clips--pair { grid-template-columns: 1fr; }
 }

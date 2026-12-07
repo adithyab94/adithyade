@@ -1,0 +1,16 @@
+{%- comment -%}
+  A short silent clip (or two side by side) that loops like a GIF, with a caption.
+    {% include video.html src="/assets/blog/my-post/clip.mp4" poster="/assets/blog/my-post/clip.jpg" label="What it shows" caption="Markdown *works* here." %}
+  Optional: src2/poster2/label2 add a second clip beside the first; size="wide" breaks out of the text column.
+{%- endcomment -%}
+<figure class="figure figure--video{% if include.size %} figure--{{ include.size }}{% endif %}">
+  <div class="figure__clips{% if include.src2 %} figure__clips--pair{% endif %}">
+    <video src="{{ include.src | relative_url }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label | escape }}"></video>
+    {%- if include.src2 %}
+    <video src="{{ include.src2 | relative_url }}"{% if include.poster2 %} poster="{{ include.poster2 | relative_url }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="{{ include.label2 | escape }}"></video>
+    {%- endif %}
+  </div>
+  {%- if include.caption %}
+  <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+  {%- endif %}
+</figure>

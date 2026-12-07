@@ -1,0 +1,36 @@
+<svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Dot chart of the Total score of 25 board runs from 25 November to 7 December. Early router runs score 0.41 to 0.48; speed, timing and smoothing variants 0.39 to 0.52; the six gripper-snap runs 0.47 to 0.55. The 10th-place line sits at 0.573, above every run." xmlns="http://www.w3.org/2000/svg">
+<text x="52.0" y="14.0" text-anchor="start" class="t-title">Total score of every run on the stage-2 set, in the order they ran</text>
+<rect class="m-ctx" x="52.0" y="29.0" width="10" height="10" rx="2"/><text x="68.0" y="38.0" text-anchor="start" class="t-ink">routing, speed, timing, smoothing</text><rect class="m-b" x="331.6" y="29.0" width="10" height="10" rx="2"/><text x="347.6" y="38.0" text-anchor="start" class="t-ink">gripper snap</text>
+<line class="grid" x1="52" x2="668" y1="232.0" y2="232.0"/><text x="44.0" y="236.0" text-anchor="end">0.40</text><line class="grid" x1="52" x2="668" y1="187.0" y2="187.0"/><text x="44.0" y="191.0" text-anchor="end">0.45</text><line class="grid" x1="52" x2="668" y1="142.0" y2="142.0"/><text x="44.0" y="146.0" text-anchor="end">0.50</text><line class="grid" x1="52" x2="668" y1="97.0" y2="97.0"/><text x="44.0" y="101.0" text-anchor="end">0.55</text><line class="grid" x1="52" x2="668" y1="52.0" y2="52.0"/><text x="44.0" y="56.0" text-anchor="end">0.60</text>
+<line class="ref" x1="52" x2="668" y1="76.3" y2="76.3"/>
+<text x="58.0" y="70.3" text-anchor="start" class="t-ink">10th place on the board, 7 Dec: 0.573</text>
+<g class="mark"><title>router-v2: 0.408</title><circle class="m-ctx" cx="66.0" cy="224.8" r="5.5"/><rect class="hit" x="56.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>router-v3: 0.445</title><circle class="m-ctx" cx="90.5" cy="191.5" r="5.5"/><rect class="hit" x="80.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>router-v4: 0.475</title><circle class="m-ctx" cx="115.0" cy="164.5" r="5.5"/><rect class="hit" x="105.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>router-v4: 0.472</title><circle class="m-ctx" cx="139.5" cy="167.2" r="5.5"/><rect class="hit" x="129.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v6: 0.484</title><circle class="m-ctx" cx="164.0" cy="156.4" r="5.5"/><rect class="hit" x="154.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v6: 0.429</title><circle class="m-ctx" cx="188.5" cy="205.9" r="5.5"/><rect class="hit" x="178.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v6 timing: 0.469</title><circle class="m-ctx" cx="213.0" cy="169.9" r="5.5"/><rect class="hit" x="203.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v7 1-step: 0.509</title><circle class="m-ctx" cx="237.5" cy="133.9" r="5.5"/><rect class="hit" x="227.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v7 1-step: 0.488</title><circle class="m-ctx" cx="262.0" cy="152.8" r="5.5"/><rect class="hit" x="252.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v8 replan: 0.394</title><circle class="m-ctx" cx="286.5" cy="237.4" r="5.5"/><rect class="hit" x="276.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v8 replan: 0.416</title><circle class="m-ctx" cx="311.0" cy="217.6" r="5.5"/><rect class="hit" x="301.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v10 adaptive: 0.499</title><circle class="m-ctx" cx="335.5" cy="142.9" r="5.5"/><rect class="hit" x="325.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v7t: 0.517</title><circle class="m-ctx" cx="360.0" cy="126.7" r="5.5"/><rect class="hit" x="350.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v7t2: 0.515</title><circle class="m-ctx" cx="384.5" cy="128.5" r="5.5"/><rect class="hit" x="374.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v9 2-step: 0.459</title><circle class="m-ctx" cx="409.0" cy="178.9" r="5.5"/><rect class="hit" x="399.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v11 fade: 0.506</title><circle class="m-ctx" cx="433.5" cy="136.6" r="5.5"/><rect class="hit" x="423.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v13 fade: 0.491</title><circle class="m-ctx" cx="458.0" cy="150.1" r="5.5"/><rect class="hit" x="448.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v12 fade: 0.488</title><circle class="m-ctx" cx="482.5" cy="152.8" r="5.5"/><rect class="hit" x="472.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v11 fade: 0.467</title><circle class="m-ctx" cx="507.0" cy="171.7" r="5.5"/><rect class="hit" x="497.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v14b snap: 0.497</title><circle class="m-b" cx="531.5" cy="144.7" r="5.5"/><rect class="hit" x="521.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v14 snap: 0.520</title><circle class="m-b" cx="556.0" cy="124.0" r="5.5"/><rect class="hit" x="546.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v14 snap: 0.547</title><circle class="m-b" cx="580.5" cy="99.7" r="5.5"/><rect class="hit" x="570.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v14 snap: 0.507</title><circle class="m-b" cx="605.0" cy="135.7" r="5.5"/><rect class="hit" x="595.0" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v15 snap: 0.519</title><circle class="m-b" cx="629.5" cy="124.9" r="5.5"/><rect class="hit" x="619.5" y="52.0" width="20.0" height="198.0"/></g>
+<g class="mark"><title>v14 snap: 0.472</title><circle class="m-b" cx="654.0" cy="167.2" r="5.5"/><rect class="hit" x="644.0" y="52.0" width="20.0" height="198.0"/></g>
+<line class="axis" x1="52" x2="668" y1="250" y2="250"/>
+<text x="66.0" y="268.0" text-anchor="middle">25 Nov</text>
+<text x="654.0" y="268.0" text-anchor="middle">7 Dec</text>
+<text x="360.0" y="268.0" text-anchor="middle">one dot per board run</text>
+</svg>
