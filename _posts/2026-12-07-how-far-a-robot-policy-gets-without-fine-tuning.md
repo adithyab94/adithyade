@@ -30,7 +30,7 @@ The [Nebius × Positronic competition](https://competition.phail.ai) scores a Do
 
 The catch: a quarter of a GPU, no network, 12 episodes at once, and the clock keeps running while the model thinks.
 
-{% include video.html src="/assets/blog/phail-null-space/molmospaces.mp4" poster="/assets/blog/phail-null-space/molmospaces-poster.jpg" label="A simulated Franka arm reaching for a small object on a kitchen counter in MolmoSpaces." src2="/assets/blog/phail-null-space/robolab.mp4" poster2="/assets/blog/phail-null-space/robolab-poster.jpg" label2="A simulated Franka arm placing a Rubik's cube to the left of a red bowl in RoboLab." caption="Left: MolmoSpaces (MuJoCo). Right: RoboLab (Isaac Lab): “put the Rubik’s cube to the left of the bowl”, done in 11.6 s." %}
+{% include video.html src="/assets/blog/phail-null-space/molmospaces.mp4" poster="/assets/blog/phail-null-space/molmospaces-poster.jpg" label="A simulated Franka arm picking up a salt shaker on a kitchen counter in MolmoSpaces." src2="/assets/blog/phail-null-space/robolab.mp4" poster2="/assets/blog/phail-null-space/robolab-poster.jpg" label2="A simulated Franka arm placing a Rubik's cube to the left of a red bowl in RoboLab." caption="Left: MolmoSpaces (MuJoCo): “pick up the shaker”. Right: RoboLab (Isaac Lab): “put the Rubik’s cube to the left of the bowl”, done in 11.6 s." %}
 
 Every run comes back like this: each episode a pass or a fail, rolled up into one number.
 
