@@ -32,9 +32,9 @@ The catch: a quarter of a GPU, no network, 12 episodes at once, and the clock ke
 
 {% include video.html src="/assets/blog/phail-null-space/molmospaces.mp4" poster="/assets/blog/phail-null-space/molmospaces-poster.jpg" label="A simulated Franka arm picking up a salt shaker on a kitchen counter in MolmoSpaces." src2="/assets/blog/phail-null-space/robolab.mp4" poster2="/assets/blog/phail-null-space/robolab-poster.jpg" label2="A simulated Franka arm placing a Rubik's cube to the left of a red bowl in RoboLab." caption="Left: MolmoSpaces (MuJoCo): “pick up the shaker”. Right: RoboLab (Isaac Lab): “put the Rubik’s cube to the left of the bowl”, done in 11.6 s." %}
 
-Every run comes back like this: each episode a pass or a fail, rolled up into one number.
+Every episode is a pass or a fail. Here's one from the organisers' highlight reel: same task, the public pi0.5 baseline and us.
 
-{% include figure.html src="/assets/blog/phail-null-space/board-result.png" alt="Episode results for one Null Space run: MolmoSpaces 27 of 50 standard and 24 of 55 lab tasks, RoboLab 25 of 50 standard and 30 of 55 lab tasks; total 54.7%." caption="Our best run, 54.7%. Each block is one episode: green succeeded, grey didn't." %}
+{% include video.html src="/assets/blog/phail-null-space/reel-pi05.mp4" poster="/assets/blog/phail-null-space/reel-pi05.jpg" label="pi0.5 fails to put a bowl in a grey bin in simulation." src2="/assets/blog/phail-null-space/reel-nullspace.mp4" poster2="/assets/blog/phail-null-space/reel-nullspace.jpg" label2="Null Space puts the red bowl in the grey bin in simulation." caption="“Put the bowl in the grey bin”. Left: pi0.5, failed. Right: Null Space, completed. Clips from Positronic Robotics’ competition reel." %}
 
 ## Pick the model that lives in the simulator
 
