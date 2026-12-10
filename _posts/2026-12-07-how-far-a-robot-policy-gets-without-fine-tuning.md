@@ -132,13 +132,13 @@ A model trained on 1.8M trajectories didn't learn from a few thousand more of th
 
 ## Then a real arm
 
-Sim is sim. So I spent our last credits putting the final image, snap and all, on Positronic's real Franka: seventeen tasks, twenty tries.
+Sim is sim. So I spent our last credits putting the final image, snap and all, on Positronic's real Franka: eighteen tasks, twenty-one tries.
 
 {% include video.html src="/assets/blog/phail-null-space/real-robot.mp4" poster="/assets/blog/phail-null-space/real-robot.jpg" label="A real Franka arm picking up a banana and putting it on a red plate on the left of a cluttered table." caption="Real Franka, real time: “put the banana on the plate on the left”, 17 s." %}
 
-14 of 20. It did the everyday pick-and-place: sponge, spoon and cube into a bowl, banana and fork onto a plate, towel over a bowl, lid on the pan, pen out of a mug. It opened a drawer, closed one and slid a cup to the left. It missed the fiddly ones: turning a spoon, closing a box with its lid, a cup into a drawer, a bottle it never reached, and two markers, one pushed around for the full 90 s. The successes took about 15 seconds. No safety stops.
+14 of 21. It did the everyday pick-and-place: sponge, spoon and cube into a bowl, banana and fork onto a plate, towel over a bowl, lid on the pan, pen out of a mug. It opened a drawer, closed one and slid a cup to the left. It missed the fiddly ones: turning a spoon, closing a box with its lid, a block into a cup, a cup into a drawer, a bottle it never reached, and two markers, one pushed around for the full 90 s. The successes took about 15 seconds. No safety stops.
 
-Twenty episodes isn't a score. But the stage-one container got 1 of 30 on this arm, and this one didn't break.
+Twenty-one episodes isn't a score. But the stage-one container got 1 of 30 on this arm, and this one didn't break.
 
 ## What I'm keeping
 
