@@ -134,6 +134,10 @@ A model trained on 1.8M trajectories didn't learn from a few thousand more of th
 
 Sim is sim. So I spent our last credits putting the final image, snap and all, on Positronic's real Franka: eighteen tasks, twenty-one tries.
 
+What surprised me was that it felt like the simulator. Same container, a short YAML listing the tasks and the tries per task, one `positronic eval run`. Someone in their lab sets up each scene from a written spec, the arm runs it, and a report comes back per task, including how far each miss got: reaching, in contact, moving it, at the target. The recordings download with one more command. You pay per episode plus per minute, so a 15-second success costs less than a 90-second flail.
+
+I'd been running private sim checks the same way all of stage two. Going from sim to a real arm was a different task list, not a different setup.
+
 {% include video.html src="/assets/blog/phail-null-space/real-robot.mp4" poster="/assets/blog/phail-null-space/real-robot.jpg" label="A real Franka arm picking up a banana and putting it on a red plate on the left of a cluttered table." caption="Real Franka, real time: “put the banana on the plate on the left”, 17 s." %}
 
 14 of 21. It did the everyday pick-and-place: sponge, spoon and cube into a bowl, banana and fork onto a plate, towel over a bowl, lid on the pan, pen out of a mug. It opened a drawer, closed one and slid a cup to the left. It missed the fiddly ones: turning a spoon, closing a box with its lid, a block into a cup, a cup into a drawer, a bottle it never reached, and two markers, one pushed around for the full 90 s. The successes took about 15 seconds. No safety stops.
@@ -148,4 +152,6 @@ Twenty-one episodes isn't a score. But the stage-one container got 1 of 30 on th
 - **Know your noise first.** Predict, then run it twice. My best single run was luck.
 - **Wrappers have a ceiling.** The right pretrained model gets you far. The rest takes training.
 
-Next time I'd build a local eval bench in week one, measure the noise before the first idea, and spend the compute on data early.
+Next time I'd build a local eval bench in week one, put the policy on a real arm in week two instead of week six, measure the noise before the first idea, and spend the compute on data early.
+
+*The robot evaluations in this work ran on the Positronic Robotics platform (<https://positronic.ro/>).*
